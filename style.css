@@ -1,0 +1,75 @@
+body{
+   background-image:url("kk.webp");
+   background-repeat :repeat;
+   background-position: center;
+   background-size:cover;
+   height:100px;
+   margin:0;
+
+}
+
+
+.nar_bar{
+    height:80px;
+    background-color:azure
+}
+
+.nar_bar img{
+    height:70px;
+    float:left;
+}
+.nar_links{
+    float:right;
+}
+
+.nar_links a{
+    color:black;
+    text-decoration:none;
+}
+
+.hero_info{
+
+    width:600px;
+    height:600px;
+    margin-left:200px;
+    margin-top:80px;
+    padding:30px;
+    background-color: aqua;
+    float:left;
+}
+
+.hero_section{
+    width:400px;
+    height:400px;
+    border-radius:300px;
+    float:right;
+    margin-top:80px;
+    margin-right:200px;
+}
+
+.hero_section img{
+    width:400px;
+    height:400px;
+    border-radius:300px;
+    float:right;
+    margin-top:80px;
+    margin-right:200px;
+}
+.thumbnail{
+    width:300px;
+    height:300px;
+}
+.card{
+    width:450px;
+    height:500px;
+    background-color:blueviolet;
+    float:left;
+    margin:10px;
+    padding:20px;
+    border-radius:50px;
+    border:3px solid;
+}
+
+.about_section{
+    clear:both;
+}
